@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 536" role="img" aria-labelledby="title desc" font-family="system-ui, -apple-system, sans-serif">
+<title id="title">Judge capabilities and optimization mechanisms</title>
+<desc id="desc">Judge branches into Evaluation and Critique, which typically support Selection and Revision respectively. Both lead to human quality gain.</desc>
+<rect width="680" height="536" rx="16" fill="#ffffff"/>
+<g fill="none" stroke="#9ca3af" stroke-width="3">
+<path d="M340 96 V130 M172 130 H508 M172 130 V164 M508 130 V164"/>
+<path d="M172 270 V320 M508 270 V320"/>
+<path d="M172 426 V458 H340 V480 M508 426 V458 H340"/>
+</g>
+<g stroke-width="1.6">
+<rect x="210" y="16" width="260" height="80" rx="14" fill="#e5e7eb" stroke="#9ca3af"/>
+<rect x="24" y="164" width="296" height="106" rx="14" fill="#e7efff" stroke="#8ca8df"/>
+<rect x="360" y="164" width="296" height="106" rx="14" fill="#e4f3eb" stroke="#84b99e"/>
+<rect x="24" y="320" width="296" height="106" rx="14" fill="#f1f3f5" stroke="#aeb5bd"/>
+<rect x="360" y="320" width="296" height="106" rx="14" fill="#f1f3f5" stroke="#aeb5bd"/>
+<rect x="184" y="480" width="312" height="40" rx="10" fill="#e5e7eb" stroke="#9ca3af"/>
+</g>
+<g text-anchor="middle">
+<text x="340" y="48" font-size="26" font-weight="600" fill="#111827">Judge</text>
+<text x="340" y="76" font-size="20" fill="#374151">质量判断与反馈</text>
+<text x="172" y="202" font-size="24" font-weight="600" fill="#204b91">Evaluation</text>
+<text x="172" y="234" font-size="20" fill="#204b91">Score / Preference</text>
+<text x="508" y="202" font-size="24" font-weight="600" fill="#23674c">Critique</text>
+<text x="508" y="234" font-size="20" fill="#23674c">Diagnosis / Feedback</text>
+<text x="172" y="358" font-size="24" font-weight="600" fill="#222222">Selection</text>
+<text x="172" y="392" font-size="20" fill="#555555">Filter / Best-of-K</text>
+<text x="508" y="358" font-size="24" font-weight="600" fill="#222222">Revision</text>
+<text x="508" y="392" font-size="20" fill="#555555">Rewrite / Regenerate</text>
+<text x="340" y="506" font-size="20" font-weight="600" fill="#333333">Human Quality Gain</text>
+</g>
+</svg>
