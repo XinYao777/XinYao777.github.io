@@ -18,6 +18,11 @@ Judge 可以评价答案（Evaluation），也可以诊断问题并提供反馈�
 
 ## 二、两类基础能力 × 两类优化机制
 
+<figure style="margin: 1.5rem auto; text-align: center;">
+  <img src="/images/judge-capabilities-framework.svg" alt="Judge 的两类基础能力与两类优化机制：Evaluation → Selection，Critique → Revision，最终指向 Human Quality Gain" style="width: 100%; max-width: 680px; height: auto; margin: 0 auto;" />
+  <figcaption style="font-size: 0.85em;">概念结构示意：上层是 Judge 的信息能力，中层是利用这些信息的优化机制，下层才是真实质量收益。RL 等训练方法也可以利用评分或反馈信号，不限于图中两条路径。</figcaption>
+</figure>
+
 | Judge 的基础能力 | 输出信号 | 典型优化机制 |
 | --- | --- | --- |
 | Evaluation Capability（评价能力） | Score、Preference | Selection：Filter、Select、Best-of-K |
