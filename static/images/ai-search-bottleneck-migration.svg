@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" role="img" aria-labelledby="title desc" font-family="system-ui, -apple-system, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+<title id="title">Bottleneck Migration：任务瓶颈迁移</title>
+<desc id="desc">技术降低某个环节的成本后，其他未被优化的环节在剩余成本中的相对占比上升，成为新的瓶颈。</desc>
+<rect width="1000" height="560" rx="18" fill="#ffffff"/>
+<text x="500" y="40" text-anchor="middle" font-size="23" font-weight="700" fill="#1f2937">Bottleneck Migration · 任务瓶颈迁移</text>
+<g stroke="#d1d5db" stroke-width="1.4">
+<rect x="40" y="86" width="270" height="360" rx="13" fill="#f8fafc"/>
+<rect x="365" y="86" width="270" height="360" rx="13" fill="#f8fafc"/>
+<rect x="690" y="86" width="270" height="360" rx="13" fill="#f8fafc"/>
+</g>
+<g text-anchor="middle" fill="#1f2937">
+<text x="175" y="122" font-size="19" font-weight="700">原始任务</text>
+<text x="500" y="122" font-size="19" font-weight="700" fill="#204b91">技术介入</text>
+<text x="825" y="122" font-size="19" font-weight="700" fill="#23674c">新的瓶颈</text>
+</g>
+<g fill="none" stroke="#9ca3af" stroke-width="2.6" stroke-linecap="round">
+<path d="M310 265 H355"/><path d="M635 265 H680"/>
+</g>
+<g fill="#9ca3af"><path d="M348 258 L360 265 L348 272 Z"/><path d="M673 258 L685 265 L673 272 Z"/></g>
+<g font-size="14" fill="#4b5563">
+<text x="64" y="164">信息获取</text><rect x="64" y="174" width="210" height="16" rx="5" fill="#dbeafe"/><rect x="64" y="174" width="42" height="16" rx="5" fill="#8ca8df"/>
+<text x="64" y="220">理解与推理</text><rect x="64" y="230" width="210" height="16" rx="5" fill="#dbeafe"/><rect x="64" y="230" width="168" height="16" rx="5" fill="#8ca8df"/>
+<text x="64" y="276">数字生产</text><rect x="64" y="286" width="210" height="16" rx="5" fill="#d1fae5"/><rect x="64" y="286" width="126" height="16" rx="5" fill="#84b99e"/>
+<text x="64" y="332">执行</text><rect x="64" y="342" width="210" height="16" rx="5" fill="#e5e7eb"/><rect x="64" y="342" width="42" height="16" rx="5" fill="#aeb5bd"/>
+<text x="64" y="388">验证</text><rect x="64" y="398" width="210" height="16" rx="5" fill="#e5e7eb"/><rect x="64" y="398" width="42" height="16" rx="5" fill="#aeb5bd"/>
+</g>
+<g text-anchor="middle">
+<text x="500" y="190" font-size="18" font-weight="700" fill="#204b91">降低信息与认知成本</text>
+<text x="500" y="225" font-size="14" fill="#4b5563">检索自动化</text>
+<text x="500" y="250" font-size="14" fill="#4b5563">理解与推理自动化</text>
+<text x="500" y="298" font-size="14" fill="#4b5563">局部成本下降</text>
+<text x="500" y="340" font-size="14" fill="#4b5563">未被优化的环节</text>
+<text x="500" y="364" font-size="14" fill="#4b5563">相对占比上升</text>
+</g>
+<g font-size="14" fill="#4b5563">
+<text x="714" y="164">信息获取</text><rect x="714" y="174" width="210" height="16" rx="5" fill="#dbeafe"/><rect x="714" y="174" width="18" height="16" rx="5" fill="#8ca8df"/>
+<text x="714" y="220">理解与推理</text><rect x="714" y="230" width="210" height="16" rx="5" fill="#dbeafe"/><rect x="714" y="230" width="42" height="16" rx="5" fill="#8ca8df"/>
+<text x="714" y="276">数字生产</text><rect x="714" y="286" width="210" height="16" rx="5" fill="#d1fae5"/><rect x="714" y="286" width="53" height="16" rx="5" fill="#84b99e"/>
+<text x="714" y="332">执行</text><rect x="714" y="342" width="210" height="16" rx="5" fill="#e5e7eb"/><rect x="714" y="342" width="105" height="16" rx="5" fill="#aeb5bd"/>
+<text x="714" y="388">验证</text><rect x="714" y="398" width="210" height="16" rx="5" fill="#e5e7eb"/><rect x="714" y="398" width="105" height="16" rx="5" fill="#aeb5bd"/>
+</g>
+<rect x="245" y="472" width="510" height="50" rx="10" fill="#f1f3f5" stroke="#aeb5bd"/>
+<text x="500" y="502" text-anchor="middle" font-size="15" font-weight="600" fill="#374151">瓶颈迁移不是固定阶段序列；新的瓶颈由具体任务的剩余成本与可行性决定。</text>
+</svg>
