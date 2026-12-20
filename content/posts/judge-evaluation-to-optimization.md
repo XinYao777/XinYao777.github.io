@@ -145,6 +145,11 @@ $$
 
 **优化信号与验收信号应当分离。**
 
+<figure style="margin: 1.5rem auto; text-align:center;">
+  <img src="/images/judge-production-evaluation.svg" alt="Production Judge 指导 Selection 或 Repair，增强后的答案由 Independent Judge 和人工盲评验证质量收益" style="width:100%;max-width:680px;height:auto;margin:0 auto;" />
+  <figcaption style="font-size:0.85em;">Production Judge 提供优化信号；Independent Judge 与人工评价共同验证相对于原始答案的真实质量收益。</figcaption>
+</figure>
+
 一个可行的流程是：
 
 $$
