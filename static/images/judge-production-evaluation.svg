@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 590" role="img" aria-labelledby="title desc" font-family="system-ui, sans-serif">
+<title id="title">Production Judge and Independent Evaluation</title>
+<desc id="desc">The original teacher is enhanced using a production judge and optimization. The enhanced output is then evaluated independently by another judge and human blind review to estimate real quality gain.</desc>
+<rect width="680" height="590" rx="16" fill="#fff"/>
+<g fill="none" stroke="#9ca3af" stroke-width="3">
+<path d="M340 80 V112 M340 274 V310 M340 380 V410 M170 410 H510 M170 410 V440 M510 410 V440 M170 530 V548 H510 V530 M340 548 V562"/>
+</g>
+<g stroke-width="1.6">
+<rect x="190" y="12" width="300" height="68" rx="14" fill="#e5e7eb" stroke="#9ca3af"/>
+<rect x="54" y="112" width="572" height="162" rx="16" fill="#e7efff" stroke="#8ca8df"/>
+<rect x="82" y="180" width="238" height="70" rx="10" fill="#fff" stroke="#8ca8df"/>
+<rect x="360" y="180" width="238" height="70" rx="10" fill="#fff" stroke="#8ca8df"/>
+<rect x="190" y="310" width="300" height="70" rx="14" fill="#e5e7eb" stroke="#9ca3af"/>
+<rect x="20" y="440" width="300" height="90" rx="12" fill="#e4f3eb" stroke="#84b99e"/>
+<rect x="360" y="440" width="300" height="90" rx="12" fill="#e4f3eb" stroke="#84b99e"/>
+<rect x="130" y="562" width="420" height="26" rx="8" fill="#e5e7eb" stroke="#9ca3af"/>
+</g>
+<g text-anchor="middle" fill="#222">
+<text x="340" y="53" font-size="23" font-weight="600">Original Teacher</text>
+<text x="340" y="143" font-size="20" font-weight="600" fill="#204b91">Production Stage</text>
+<text x="201" y="207" font-size="19" font-weight="600" fill="#204b91">Production Judge</text>
+<text x="201" y="233" font-size="16" fill="#204b91">Score / Feedback</text>
+<text x="479" y="207" font-size="19" font-weight="600" fill="#204b91">Optimization</text>
+<text x="479" y="233" font-size="16" fill="#204b91">Selection / Repair</text>
+<text x="340" y="352" font-size="23" font-weight="600">Enhanced Output</text>
+<text x="170" y="476" font-size="19" font-weight="600" fill="#23674c">Independent Judge</text>
+<text x="170" y="504" font-size="16" fill="#23674c">独立评价</text>
+<text x="510" y="476" font-size="19" font-weight="600" fill="#23674c">Human Evaluation</text>
+<text x="510" y="504" font-size="16" fill="#23674c">人工盲评</text>
+<text x="340" y="581" font-size="17" font-weight="600">Quality Gain Estimation</text>
+</g></svg>
