@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" role="img" aria-labelledby="title desc" font-family="system-ui, -apple-system, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+<title id="title">搜索在任务中的两种角色</title>
+<desc id="desc">搜索既可以作为工具性认知任务中的中间环节，也可以服务于以理解和知识改善为目标的内在认知任务。</desc>
+<rect width="920" height="520" rx="18" fill="#ffffff"/>
+<text x="460" y="38" text-anchor="middle" font-size="23" font-weight="700" fill="#1f2937">搜索在任务中的两种角色</text>
+<rect x="330" y="62" width="260" height="60" rx="12" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.6"/>
+<text x="460" y="98" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2937">Human Need · 用户需求</text>
+<g fill="none" stroke="#9ca3af" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M460 122 V150 H230 V180"/>
+<path d="M460 150 H690 V180"/>
+<path d="M230 245 V278"/>
+<path d="M690 245 V278"/>
+<path d="M230 348 V381"/>
+<path d="M690 348 V381"/>
+</g>
+<rect x="45" y="180" width="370" height="65" rx="12" fill="#e7efff" stroke="#8ca8df" stroke-width="1.6"/>
+<rect x="505" y="180" width="370" height="65" rx="12" fill="#e4f3eb" stroke="#84b99e" stroke-width="1.6"/>
+<rect x="45" y="278" width="370" height="70" rx="12" fill="#f1f3f5" stroke="#aeb5bd" stroke-width="1.6"/>
+<rect x="505" y="278" width="370" height="70" rx="12" fill="#f1f3f5" stroke="#aeb5bd" stroke-width="1.6"/>
+<rect x="45" y="381" width="370" height="70" rx="12" fill="#e7efff" stroke="#8ca8df" stroke-width="1.6"/>
+<rect x="505" y="381" width="370" height="70" rx="12" fill="#e4f3eb" stroke="#84b99e" stroke-width="1.6"/>
+<g text-anchor="middle">
+<text x="230" y="207" font-size="19" font-weight="700" fill="#204b91">Instrumental Cognition</text>
+<text x="230" y="229" font-size="14" fill="#365b91">工具性认知：为了完成其他任务</text>
+<text x="690" y="207" font-size="19" font-weight="700" fill="#23674c">Intrinsic Cognition</text>
+<text x="690" y="229" font-size="14" fill="#23674c">内在认知：理解本身就是目标</text>
+<text x="230" y="307" font-size="19" font-weight="700" fill="#374151">Search → Information</text>
+<text x="230" y="330" font-size="14" fill="#6b7280">获取影响后续行动的信息</text>
+<text x="690" y="307" font-size="19" font-weight="700" fill="#374151">Search → Knowledge</text>
+<text x="690" y="330" font-size="14" fill="#6b7280">寻找材料以形成理解</text>
+<text x="230" y="410" font-size="19" font-weight="700" fill="#204b91">Decision / Action</text>
+<text x="230" y="433" font-size="14" fill="#365b91">搜索是任务中的中间环节</text>
+<text x="690" y="410" font-size="19" font-weight="700" fill="#23674c">Understanding / Learning</text>
+<text x="690" y="433" font-size="14" fill="#23674c">认知状态改善可以是最终结果</text>
+</g>
+<text x="460" y="488" text-anchor="middle" font-size="14" fill="#6b7280">人类需要的是信息、理解或任务结果；搜索只是实现这些目标的一种机制。</text>
+</svg>
