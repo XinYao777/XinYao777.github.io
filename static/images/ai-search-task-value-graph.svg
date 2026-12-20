@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 690" role="img" aria-labelledby="title desc" font-family="system-ui, -apple-system, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+<title id="title">从需求到任务结果：Task Value Graph</title>
+<desc id="desc">用户需求被定义为任务和期望结果，再分解为信息获取、理解处理、推理等能力，并分成决策执行路径和数字生产路径，最终通过验证形成结果。</desc>
+<rect width="960" height="690" rx="18" fill="#ffffff"/>
+<text x="480" y="38" text-anchor="middle" font-size="23" font-weight="700" fill="#1f2937">从需求到任务结果：任务图，而非固定流水线</text>
+<g fill="none" stroke="#9ca3af" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M480 112 V139"/>
+<path d="M480 210 V239"/>
+<path d="M480 310 V338"/>
+<path d="M480 402 V426 H245 V455"/>
+<path d="M480 426 H715 V455"/>
+<path d="M245 545 V572 H480 V594"/>
+<path d="M715 545 V572 H480"/>
+<path d="M480 650 V665"/>
+</g>
+<g stroke-width="1.6">
+<rect x="330" y="58" width="300" height="54" rx="12" fill="#e5e7eb" stroke="#9ca3af"/>
+<rect x="300" y="139" width="360" height="71" rx="12" fill="#f1f3f5" stroke="#aeb5bd"/>
+<rect x="300" y="239" width="360" height="71" rx="12" fill="#e7efff" stroke="#8ca8df"/>
+<rect x="260" y="338" width="440" height="64" rx="12" fill="#f8fafc" stroke="#aeb5bd"/>
+<rect x="70" y="455" width="350" height="90" rx="12" fill="#e7efff" stroke="#8ca8df"/>
+<rect x="540" y="455" width="350" height="90" rx="12" fill="#e4f3eb" stroke="#84b99e"/>
+<rect x="330" y="594" width="300" height="56" rx="12" fill="#e5e7eb" stroke="#9ca3af"/>
+</g>
+<g text-anchor="middle" fill="#1f2937">
+<text x="480" y="91" font-size="20" font-weight="700">Human Need · 人类需求</text>
+<text x="480" y="168" font-size="20" font-weight="700">Task &amp; Desired Outcome</text>
+<text x="480" y="191" font-size="15" fill="#4b5563">当前状态 → 期望状态</text>
+<text x="480" y="268" font-size="20" font-weight="700" fill="#204b91">Task Decomposition · 任务分解</text>
+<text x="480" y="291" font-size="15" fill="#365b91">信息获取 · 理解处理 · 推理 · 决策 · 生产 · 执行 · 验证</text>
+<text x="480" y="376" font-size="19" font-weight="700">根据任务依赖关系组织能力</text>
+<text x="245" y="488" font-size="20" font-weight="700" fill="#204b91">Decision Path · 决策路径</text>
+<text x="245" y="516" font-size="16" fill="#365b91">选择行动 → 执行行动</text>
+<text x="715" y="488" font-size="20" font-weight="700" fill="#23674c">Production Path · 生产路径</text>
+<text x="715" y="516" font-size="16" fill="#23674c">构造成果 → 交付成果</text>
+<text x="480" y="628" font-size="20" font-weight="700">Verification → Outcome</text>
+</g>
+<text x="480" y="681" text-anchor="middle" font-size="13" fill="#6b7280">复杂任务可以并行、循环或分支；并非所有任务都经过全部节点。</text>
+</svg>
